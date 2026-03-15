@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Place at: android/app/src/main/res/xml/filepaths.xml
+  (note: filename is "filepaths" not "file_paths" — must match
+   android:resource="@xml/filepaths" in AndroidManifest.xml)
+-->
+<paths>
+    <external-path name="external-path" path="."/>
+    <external-cache-path name="external-cache-path" path="."/>
+    <external-files-path name="external-files-path" path="."/>
+    <files-path name="files_path" path="."/>
+    <cache-path name="cache-path" path="."/>
+    <root-path name="root" path="."/>
+</paths>
